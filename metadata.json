@@ -1,0 +1,5 @@
+{
+  "name": "TXT to VID",
+  "description": "Upload an image, write a prompt, and generate a stunning video with AI. This application uses Google's Veo model to bring your static images to life.",
+  "requestFramePermissions": []
+}
